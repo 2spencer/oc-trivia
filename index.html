@@ -497,7 +497,7 @@
         <div class="price-tag">
           <div class="price-tag-hole"></div>
           <div class="pt-eyebrow">EVERY WEEK</div>
-          <div class="pt-num" id="game-count">36</div>
+          <div class="pt-num" id="game-count">30</div>
           <div class="pt-label">GAMES ON THE BOARD</div>
           <div class="pt-days">MON · TUE · WED · THU · FRI · SUN</div>
         </div>
@@ -547,7 +547,7 @@
       <div class="section-tag tag-navy">§ THE BIG BOARD</div>
       <h2 class="section-h2">Where<br>to <span class="accent-red">play</span><span class="accent-teal">.</span></h2>
     </div>
-    <p class="section-desc">Thirty-six weekly nights + three monthly drop-ins. Always confirm on Instagram before you go — schedules wobble.</p>
+    <p class="section-desc">Thirty weekly nights + three monthly drop-ins. Always confirm on Instagram before you go — schedules wobble.</p>
   </div>
   <div id="schedule-grid"></div>
   <div class="monthly-block">
@@ -588,12 +588,12 @@
       <p>Looking for trivia nights near you? OC Trivia Tracker lists every weekly pub quiz happening in Orange County. From San Clemente to Anaheim, find trivia in Dana Point, Mission Viejo, Aliso Viejo, Laguna Niguel, Rancho Santa Margarita, and beyond.</p>
     </div>
     <div>
-      <h3 style="color: var(--navy); font-weight: 700; margin-bottom: 12px;">36 Weekly Games Every Week</h3>
+      <h3 style="color: var(--navy); font-weight: 700; margin-bottom: 12px;">30 Weekly Games Every Week</h3>
       <p>Whether you're searching for "trivia near me" or planning your week, we've got you covered. Browse trivia by day — find Monday matchups, Tuesday pub quizzes, Wednesday competitions, Thursday matches, plus Friday and Sunday games. Each venue hosts different trivia formats and prize options.</p>
     </div>
     <div>
       <h3 style="color: var(--navy); font-weight: 700; margin-bottom: 12px;">Top Trivia Hosts in Orange County</h3>
-      <p>Hosted by the best in the business: King Trivia, Thinky Drinky Trivia, Geeks Who Drink, DJ Trivia, Sunset Trivia, Little Witch Presents, Epic Pub Quiz, and Pop Quiz Trivia. Each brings their own style and questions to Orange County venues.</p>
+      <p>Hosted by the best in the business: King Trivia, Geeks Who Drink, DJ Trivia, Sunset Trivia, Little Witch Presents, Epic Pub Quiz, and Pop Quiz Trivia. Each brings their own style and questions to Orange County venues.</p>
     </div>
     <div>
       <h3 style="color: var(--navy); font-weight: 700; margin-bottom: 12px;">Always Updated Schedules</h3>
@@ -610,26 +610,20 @@
 
 <script>
   const SCHEDULE = [
-    { day:'Tuesday',   venue:'OC Local Taproom',          city:'Laguna Niguel',          time:'6:30 PM',  host:'Thinky Drinky Trivia', href:'https://www.instagram.com/oclocaltaproom/' },
-    { day:'Monday',    venue:'Three Stags Irish Pub',    city:'Laguna Beach',           time:'Time TBC', host:'Host TBC',             href:'https://amp.eventbrite.com/d/ca--laguna-beach/trivia/?page=4' },
-    { day:'Tuesday',   venue:'Station Craft',             city:'Dana Point',             time:'7:00 PM',  host:'Venue-run',            href:'https://stationcraft.com' },
-    { day:'Tuesday',   venue:"Selma's Chicago Pizzeria",  city:'Rancho Santa Margarita', time:'6:00 PM',  host:'Geeks Who Drink',      href:'https://www.geekswhodrink.com' },
+    { day:'Tuesday',   venue:'Station Craft',             city:'Dana Point',             time:'7:00 PM',  host:'DJ Trivia',            href:'https://stationcraft.com' },
+    { day:'Tuesday',   venue:"Selma's Chicago Pizzeria",  city:'Rancho Santa Margarita', time:'6:30 PM',  host:'Geeks Who Drink',      href:'https://www.geekswhodrink.com' },
     { day:'Tuesday',   venue:'Wigz Sandwich Shop',        city:'Laguna Beach',           time:'6:30 PM',  host:'King Trivia',          href:'https://kingtrivia.com' },
-    { day:'Tuesday',   venue:'Laguna Beer Co.',           city:'Laguna Beach',           time:'7:00 PM',  host:'Savage Trivia',        href:'https://www.instagram.com/savagetrivia/' },
+    { day:'Tuesday',   venue:'Laguna Beer Co.',           city:'Rancho Santa Margarita', time:'7:00 PM',  host:'Savage Trivia',        href:'https://www.instagram.com/savagetrivia/' },
     { day:'Tuesday',   venue:"Gibroni's Pizza",           city:'San Clemente',           time:'7:00 PM',  host:'DJ Trivia',            href:'https://www.djtrivia.com' },
     { day:'Tuesday',   venue:'Miramar Food Hall',         city:'San Clemente',           time:'6:00 PM',  host:'Sunset Trivia',        href:'https://www.instagram.com/sunsettrivia/' },
-    { day:'Tuesday',   venue:'The Station',               city:'San Juan Capistrano',    time:'6:30 PM',  host:'Host TBC',             href:'https://www.eventbrite.com/d/ca--san-juan-capistrano/trivia/' },
-    { day:'Tuesday',   venue:'Salty Turf',                city:'San Clemente',           time:'6:30 PM',  host:'T3 Night',             href:'https://saltyturf.com' },
+    { day:'Tuesday',   venue:'Salty Turf',                city:'San Clemente',           time:'6:30 PM',  host:'Little Witch Presents',             href:'https://saltyturf.com' },
     { day:'Tuesday',   venue:'SBC',                       city:'Aliso Viejo',            time:'7:00 PM',  host:'King Trivia',          href:'https://kingtrivia.com' },
     { day:'Wednesday', venue:'Los Molinos Beer Co.',      city:'San Clemente',           time:'6:30 PM',  host:'Little Witch Presents',href:'https://losmolinosbeer.com' },
-    { day:'Wednesday', venue:'Delahunt Tap Room',         city:'Dana Point',             time:'6:30 PM',  host:'Venue-run',            href:'https://www.instagram.com/delahuntbrewing/' },
     { day:'Wednesday', venue:'Left Coast Tasting Room',   city:'San Clemente',           time:'7:00 PM',  host:'Geeks Who Drink',      href:'https://www.geekswhodrink.com' },
-    { day:'Wednesday', venue:"The Original Patsy's Irish Pub", city:'Laguna Niguel',    time:'Time TBC', host:'Host TBC',             href:'https://www.eventbrite.com/d/ca--san-juan-capistrano/trivia/' },
     { day:'Wednesday', venue:'The Thirty Two',            city:'Mission Viejo',          time:'6:30 PM',  host:'King Trivia',          href:'https://kingtrivia.com' },
-    { day:'Thursday',  venue:'Station Craft Taproom',     city:'San Clemente',           time:'6:30 PM',  host:'Venue-run',            href:'https://sc.stationcraft.com' },
+    { day:'Wednesday', venue:'Station Craft Taproom',     city:'San Clemente',           time:'6:00 PM',  host:'King Trivia',            href:'https://sc.stationcraft.com' },
     { day:'Thursday',  venue:'Pizza Port',                city:'San Clemente',           time:'7:00 PM',  host:'Sunset Trivia',        href:'https://www.eventbrite.com/e/trivia-night-pizza-port-san-clemente-tickets-1998911604418' },
     { day:'Thursday',  venue:'Dry Society',               city:'Mission Viejo',          time:'6:30 PM',  host:'King Trivia',          href:'https://kingtrivia.com' },
-    { day:'Thursday',  venue:'Dana Point Ale House',      city:'Dana Point',             time:'6:15 PM',  host:'Every other week*',    href:'https://www.instagram.com/danapointalehouse/' },
     { day:'Monday', venue:'Flashpoint Brewery', city:'Huntington Beach', time:'6:30 PM', host:'Sunset Trivia', href:'https://sunsettrivia.com/locations-list' },
     { day:'Monday', venue:'Brewery X', city:'Anaheim', time:'8:00 PM', host:'Pop Quiz Trivia', href:'https://www.playpopquiz.com/' },
     { day:'Tuesday', venue:"Oggi's Sports Brewhouse", city:'Mission Viejo', time:'6:30 PM', host:'Epic Pub Quiz', href:'https://www.epicpubquiz.com/' },
@@ -650,18 +644,17 @@
 
   const MONTHLY = [
     { venue:'Docent Brewing',       city:'SJC · San Clemente · Laguna Hills', cadence:'Check schedule' },
-    { venue:'Project Social',       city:'Dana Point',                        cadence:'1st Thursday · 6:30 PM' },
+    { venue:'Project Social',       city:'Dana Point',                        cadence:'2nd Thursday · 6:30 PM' },
     { venue:'SteelCraft',           city:'Garden Grove',                      cadence:'3rd Wednesday · 6:30 PM' },
   ];
 
   const HOSTS = [
-    { name:'Savage Trivia',         blurb:'Laguna Beer Co. Laguna Beach (Tues 7 PM). New to the OC trivia scene!',                 url:'savagetrivia',           href:'https://www.instagram.com/savagetrivia/',              tint:'#e02a2a', fg:'#fff4d6', rot:1    },
-    { name:'Thinky Drinky',         blurb:'QR code format. OC Local Taproom (Tues). Prizes for 1st–3rd.',  url:'thinkydrinkytrivia.com', href:'https://www.thinkydrinkytrivia.com',                   tint:'#ffcc2a', fg:'#1b1a3a', rot:-1   },
-    { name:'King Trivia',           blurb:'Wigz Laguna Beach (Tues) + Dry Society Mission Viejo (Thurs).',                          url:'kingtrivia.com',         href:'https://kingtrivia.com',                               tint:'#1ca4a4', fg:'#fff4d6', rot:0.5  },
+    { name:'Savage Trivia',         blurb:'Laguna Beer Co. RSM (Tues 7 PM). New to the OC trivia scene!',                 url:'savagetrivia',           href:'https://www.instagram.com/savagetrivia/',              tint:'#e02a2a', fg:'#fff4d6', rot:1    },
+    { name:'King Trivia',           blurb:'Wigz (Tues), Station Craft San Clemente (Wed) + Dry Society (Thurs).',                          url:'kingtrivia.com',         href:'https://kingtrivia.com',                               tint:'#1ca4a4', fg:'#fff4d6', rot:0.5  },
     { name:'Geeks Who Drink',       blurb:"Selma's RSM (Tues) + Left Coast SC (Wed). Classic 8-round pub format.",                  url:'geekswhodrink.com',      href:'https://www.geekswhodrink.com',                        tint:'#ff7dae', fg:'#1b1a3a', rot:-0.5 },
     { name:'DJ Trivia',             blurb:"Gibroni's (Tues), Shelter Distilling (Wed) + The Ranch Sports Grill (Sun).",                                  url:'djtrivia.com',           href:'https://www.djtrivia.com',                             tint:'#e02a2a', fg:'#fff4d6', rot:1    },
     { name:'Sunset Trivia',         blurb:'Miramar Food Hall San Clemente (Tues 6 PM) + Pizza Port San Clemente (Thurs 7 PM). Also Huntington Beach, Lake Forest + Placentia.',     url:'@sunsettrivia',          href:'https://www.instagram.com/sunsettrivia/',              tint:'#1ca4a4', fg:'#fff4d6', rot:-1   },
-    { name:'Little Witch Presents', blurb:'Los Molinos Beer Co. every Wednesday at 6:30 PM. Championship rounds available.',        url:'kleinahexa.com',         href:'https://www.kleinahexa.com/little-witch-presents',     tint:'#ffcc2a', fg:'#1b1a3a', rot:-0.5 },
+    { name:'Little Witch Presents', blurb:'Salty Turf (Tues) + Los Molinos Beer Co. (Wed). Championship rounds available.',        url:'kleinahexa.com',         href:'https://www.kleinahexa.com/little-witch-presents',     tint:'#ffcc2a', fg:'#1b1a3a', rot:-0.5 },
     { name:'Epic Pub Quiz', blurb:"Oggi's (Tues), Radiant (Wed), The Viv Hotel (Thurs) + GameCraft (Fri).", url:'epicpubquiz.com', href:'https://www.epicpubquiz.com/', tint:'#ff7dae', fg:'#1b1a3a', rot:1 },
     { name:'Pop Quiz Trivia', blurb:"Brewery X (Mon), Tony's Deli (Tues) + Craft Burger Co. (Wed).", url:'playpopquiz.com', href:'https://www.playpopquiz.com/', tint:'#e02a2a', fg:'#fff4d6', rot:-0.5 },
     { name:'Live Prize Trivia', blurb:'The Village Inn on Balboa Island (Tues 7 PM).', url:'liveprizetrivia.com', href:'https://liveprizetrivia.com/', tint:'#1ca4a4', fg:'#fff4d6', rot:0.5 },
